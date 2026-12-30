@@ -166,11 +166,12 @@ main{
   background: rgba(0,0,0,.55);
   font-size: 25px;
   cursor: pointer;
+  transition: ease 0.3s;
 }
 
 .prev-btn:hover,
 .next-btn:hover {
-  background: rgba(0,0,0,.85);
+  background: rgba(98, 98, 98, 0.85);
 }
 
 .prev-btn { left: 14px; }
